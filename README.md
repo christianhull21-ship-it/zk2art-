@@ -1,6 +1,6 @@
 # zk2art | Zachary Kamysz
 
-[View my personal portfolio website to view the demo](blacklanterndigital.com) · [Artist Instagram](https://www.instagram.com/zk2art/) · [Email Zachary](mailto:zkamysztattoo@gmail.com)
+[View the ZK2ART demo](https://zk2art-demo.blacklanterndigital.com/portfolio) · [Artist Instagram](https://www.instagram.com/zk2art/) · [Email Zachary](mailto:zkamysztattoo@gmail.com)
 
 A responsive tattoo portfolio for Zachary Kamysz at Aztek Ink in Tinley Park, Illinois. Built with HTML, CSS and vanilla JavaScript.
 
