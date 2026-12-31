@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="leaf" x2="1" y2="1">
+      <stop stop-color="#fff0b8"/>
+      <stop offset=".45" stop-color="#e3b362"/>
+      <stop offset="1" stop-color="#92612e"/>
+    </linearGradient>
+    <g id="scroll">
+      <path d="M6 35V22Q6 6 22 6H72" stroke="#241607" stroke-width="2"/>
+      <path d="M6 35V22Q6 6 22 6H72" stroke="url(#leaf)" stroke-width="1"/>
+      <path d="M10 22C12 10 24 8 32 11S45 10 49 6M17 14C24 6 31 9 29 13C28 16 23 15 25 12" stroke="#eac47e" stroke-width="1.1"/>
+      <path d="M6 7Q9 10 15 11Q10 12 11 17Q7 13 6 7ZM31 6Q43 7 50 2Q46 8 31 6ZM48 6L55 4L62 6L55 8ZM6 31L8 36L6 42L4 36Z" fill="url(#leaf)"/>
+      <circle cx="67" cy="6" r="1.5" fill="#ffe2a1"/>
+    </g>
+  </defs>
+  <use href="#scroll"/>
+  <use href="#scroll" x="-100%" transform="scale(-1 1)"/>
+  <use href="#scroll" y="-100%" transform="scale(1 -1)"/>
+  <use href="#scroll" x="-100%" y="-100%" transform="scale(-1 -1)"/>
+</svg>

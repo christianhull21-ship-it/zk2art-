@@ -1,0 +1,117 @@
+/* Keep the portfolio link's entire painted area clickable and stationary at rest. */
+.viewAll {
+  margin-top: 20px;
+  transform: none;
+}
+.viewAll a {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+:is(.viewAll a, .social-btn, .booking-modal-btn, .merch-modal-shopify-btn)::after {
+  display: none;
+}
+
+:root {
+  --hover-gold: #ffdc93;
+  --hover-ease: cubic-bezier(.2,.78,.24,1);
+}
+:is(a, button, .tile, input, select, textarea):focus-visible {
+  outline: 2px solid #ebae51;
+  outline-offset: 3px;
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.nav-list, .nav-list-mobile, .contact-grid) a, .logo, .logo-mobile {
+    transition: color .25s, text-shadow .35s, transform .32s var(--hover-ease);
+  }
+  :is(.nav-list, .nav-list-mobile, .contact-grid) a:hover,
+  :is(.logo, .logo-mobile):hover, .contact-grid a:hover p {
+    color: var(--hover-gold);
+    text-shadow: 0 0 14px #e4a34a70;
+  }
+  .nav-list a::after, .contact-grid a::after {
+    left: 50%;
+    transform: translateX(-50%);
+    transition: width .38s var(--hover-ease);
+  }
+  :is(.iconContainerDesktop, .iconContainer) .logo-pic {
+    transition: transform .5s var(--hover-ease), filter .4s;
+  }
+  .logo:hover + .logo-pic {
+    transform: rotate(-6deg) scale(1.08);
+    filter: drop-shadow(0 0 8px #eab75888);
+  }
+
+  body :is(.portfolio-card, .service-card, .booking-card, .merch-card, .booking-box,
+      .contact-card, .contact-card-3, .tile, .about-image, .success-card) {
+    transition: transform .45s var(--hover-ease), border-color .32s, box-shadow .45s;
+  }
+  body :is(.portfolio-card, .service-card, .booking-card, .merch-card, .booking-box,
+      .contact-card, .contact-card-3, .tile, .about-image, .success-card):hover {
+    transform: translateY(-6px);
+    border-color: var(--hover-gold);
+    box-shadow: 0 20px 38px #0008, 0 0 24px #d99d4338, inset 0 0 14px #f8c57212;
+  }
+  .portfolio-card img, .about-image img, .merch-img-wrap img, .tile img {
+    transition: transform .65s var(--hover-ease), filter .48s;
+  }
+  .portfolio-card:hover img, .merch-card:hover .merch-img-wrap img, .tile:hover img {
+    transform: scale(1.045);
+    filter: brightness(1.1) contrast(1.04);
+  }
+  .portfolio-card:hover img { transform-origin: center bottom; }
+  .about-image img:hover { filter: brightness(1.2); transform: scale(1.018); }
+  :is(.merch-card-content, .portfolio-card-content)::before {
+    transition: scale .48s var(--hover-ease), filter .4s;
+    transform-origin: left center;
+  }
+  :is(.merch-card, .portfolio-card):hover > :is(.merch-card-content, .portfolio-card-content)::before {
+    scale: 1.22;
+    filter: drop-shadow(0 0 4px #ffc66799);
+  }
+
+  body :is(button, .btn, .book-btn, .viewAll, .social-btn, .merch-btn,
+      .booking-btn, .booking-modal-btn, .merch-modal-shopify-btn) {
+    transition: transform .32s var(--hover-ease), box-shadow .32s, filter .3s,
+      border-color .28s, color .28s, background-color .28s;
+  }
+  body button:enabled:hover,
+  body :is(.btn, .book-btn, .viewAll, .social-btn, .merch-btn,
+      .booking-btn, .booking-modal-btn, .merch-modal-shopify-btn):hover {
+    transform: translateY(-3px) scale(1.025);
+    filter: brightness(1.12);
+    border-color: var(--hover-gold);
+    box-shadow: 0 8px 20px #0005, 0 0 18px #e2a44450, inset 0 0 10px #ffcf761c;
+  }
+  body button:is(.consultation-close, .booking-modal-close, .coverup-modal-close,
+      .merch-modal-close, .slideshow-close, .hamburger-btn.close):hover {
+    transform: rotate(90deg) scale(1.08);
+  }
+  body button.slideshow-nav:enabled:hover { transform: scale(1.08); }
+  @media (max-width: 900px) {
+    body button.slideshow-nav:enabled:hover { transform: translateY(-50%) scale(1.08); }
+  }
+  :is(.form-group, .coverup-form-group) :is(input, select, textarea):hover:not(:focus) {
+    border-color: #b8833f;
+    box-shadow: 0 0 0 3px #c28b3b24;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body :is(button, a, .viewAll, .tile, .trace-card, .success-card, img, input, select, textarea),
+  body :is(a, button, .portfolio-card-content, .merch-card-content)::before,
+  body :is(a, button)::after { transition: none !important; }
+  body :is(button, a, .viewAll, .tile, .service-card, .booking-card, .merch-card,
+      .contact-card, .contact-card-3, .booking-box, .about-image, .portfolio-card,
+      .success-card, .logo-pic, .about-image img):hover,
+  body :is(.tile, .portfolio-card, .merch-card):hover img,
+  .logo:hover + .logo-pic { transform: none !important; }
+  :is(.merch-card, .portfolio-card):hover > :is(.merch-card-content, .portfolio-card-content)::before {
+    scale: 1;
+  }
+  @media (max-width: 900px) {
+    body button.slideshow-nav:hover { transform: translateY(-50%) !important; }
+  }
+}

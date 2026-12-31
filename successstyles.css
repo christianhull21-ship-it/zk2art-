@@ -1,0 +1,210 @@
+ body {
+  font-family: "Inter", sans-serif;
+  background: #0b0b0d;
+  color: #f5f5f5;
+  line-height: 1.6;
+    }
+
+    .page-content {
+  position: relative;
+  z-index: 1;
+  height: 100svh;
+}
+
+.page-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("images/arch.png");
+  background-position: center -100px;
+  background-size: 100% auto;
+  opacity: 0.3;
+  z-index: -1;
+}
+
+
+
+
+
+
+    .success-wrapper {
+      width: 100%;
+      max-width: 520px;
+      height: 100svh;
+      padding: 20px;
+       margin: auto;
+       margin-top: 90px;
+    }
+
+    .success-card {
+      position: relative;
+      padding: 40px 32px;
+      border-radius: 24px;
+       
+      background:
+      rgba(0,0,0,0.3);
+
+      border: 2px solid rgba(217, 179, 106, 0.25);
+
+      box-shadow:
+        0 20px 50px rgba(0,0,0,0.5),
+        0 0 30px rgba(197, 74, 50, 0.12),
+        inset 0 1px 0 rgba(255,255,255,0.04);
+
+      text-align: center;
+      animation: fadeUp 0.6s ease;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+   .iconContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; 
+  padding-bottom: 20px;
+
+  width: 100%;
+ 
+}
+
+
+.checkmark,
+.logo-pic {
+  width: 90px;
+  height: 90px;
+}
+
+
+.checkmark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217,179,106,0.2), transparent);
+
+  font-size: 52px;
+  line-height: 1;
+  color: #d9b36a;
+
+  box-shadow: 0 0 25px rgba(217,179,106,0.2);
+}
+
+
+.logo-pic {
+  display: block;
+  object-fit: cover; 
+
+  border-radius: 50%;
+  border: 2px solid rgba(217,179,106,0.4);
+}
+
+    .kicker {
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(217, 179, 106, 0.9);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 2.6rem);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .subtext {
+      margin-top: 14px;
+      color: rgba(235, 227, 214, 0.7);
+      line-height: 1.7;
+    }
+
+    .divider {
+      margin: 26px auto;
+      width: 60%;
+      height: 2px;
+      background: linear-gradient(
+        90deg,
+        rgba(217,179,106,0.5),
+        rgba(197,74,50,0.6)
+      );
+      position: relative;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "✦";
+      position: absolute;
+      top: -10px;
+      font-size: 12px;
+      color: rgba(217,179,106,0.8);
+    }
+
+    .divider::before { left: -14px; }
+    .divider::after { right: -14px; }
+
+    .info {
+      font-size: 0.9rem;
+      color: rgba(235, 227, 214, 0.6);
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.9rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+
+      background: linear-gradient(
+        90deg,
+        #7a2218,
+        #c54a32,
+        #d9b36a,
+        #c54a32
+      );
+
+      color: #140d0b;
+
+      box-shadow:
+        0 14px 30px rgba(0,0,0,0.4),
+        0 0 24px rgba(197, 74, 50, 0.2);
+
+      transition: all 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 18px 40px rgba(0,0,0,0.5),
+        0 0 32px rgba(197, 74, 50, 0.35);
+    }
+
+    @media (max-width: 600px) {
+      .success-card {
+        padding: 30px 20px;
+      }
+    }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page-content { display: grid; min-height: 100svh; height: auto; }
+.success-wrapper { margin: auto; height: auto; min-width: 0; }
+.success-card { background: #141113ed; border: 1px solid #d9b36a99; }
+.success-card h1 { font-size: clamp(1.5rem, 7vw, 2.35rem); line-height: 1.15; }
+.success-card .btn { background: linear-gradient(120deg, #f0d19b, #d4a55c); }

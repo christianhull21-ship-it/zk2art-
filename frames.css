@@ -1,0 +1,54 @@
+/* The inset engraving sits above images and below the animated perimeter. */
+:is(.merch-card, .portfolio-card, .service-card, .contact-card, .contact-card-3,
+    .booking-card, .booking-box, .about-image, .success-card) {
+  position: relative;
+  border-color: #bd9256;
+}
+:is(.merch-card, .portfolio-card, .service-card, .contact-card, .contact-card-3,
+    .booking-card, .booking-box, .about-image, .success-card)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  border-radius: inherit;
+  background: url("images/card-frame.svg") center / 100% 100% no-repeat;
+  outline: 1px solid #d7ae6552;
+  outline-offset: -7px;
+  box-shadow: inset 0 0 0 2px #130e0a66, inset 0 0 12px #28170777;
+}
+:is(.merch-card-content, .portfolio-card-content) {
+  position: relative;
+  border-top-color: #ba9056;
+}
+:is(.merch-card-content, .portfolio-card-content)::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  width: 124px;
+  height: 20px;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: url("images/filigree.svg") center / contain no-repeat,
+    radial-gradient(ellipse, #100e0d 36%, transparent 72%);
+}
+.portfolio-card-content { padding: 1.4rem; }
+.booking-card .booking-card-top { padding-top: 22px; }
+.booking-card.recommended { border-color: #ffdb92; }
+
+/* Keep photo captions and scrollable forms clear of ornament. */
+.tile::after, .booking-modal-box, .merch-modal-box,
+.coverup-modal-box, .consultation-box {
+  outline: 1px solid #d7ac6599;
+  outline-offset: -6px;
+}
+.tile::after { border-radius: inherit; }
+.tile { border-color: #b88e50; }
+@media (max-width: 600px) {
+  .contact-card, .contact-card-3, .service-card { padding-block: 1.4rem; }
+}
+/* Leave space between the actions and the lower corner scrollwork. */
+.home-merch-preview .merch-card-content,
+.merch-card .merch-card-content,
+.booking-card .booking-card-content { padding-bottom: 26px; }
