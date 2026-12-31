@@ -126,7 +126,7 @@
     aspect-ratio: 3/4;
     background: url("images/arch.png") center / 100% 100% no-repeat,
       radial-gradient(ellipse closest-side, transparent 48%, #100e10 100%),
-      url("images/flash-1.svg") center / 84% auto no-repeat;
+      url("tattooimgs/image0.jpeg") center / 84% auto no-repeat;
     mask-image: linear-gradient(transparent, black 8% 84%, transparent),
       linear-gradient(90deg, transparent, black 9% 91%, transparent);
     mask-composite: intersect;
@@ -238,6 +238,3 @@
   color: var(--ivory);
   font-size: .95rem;
 }
-
-.logo, .logo-mobile { font-size: clamp(.8rem, 2vw, 1.1rem); }
-.logo-pic { max-height: 72px; object-fit: contain; }

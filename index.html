@@ -1,21 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="styles.css">
-  <title>Nocturne | Custom Tattoos Home</title>
+  <title>zk2art | Custom Tattoos Home</title>
   <meta
     name="description"
     content="Professional tattoo artist portfolio featuring custom work, flash designs, booking information, and contact details."
   />
 
-  
-   
-  
-  
-  
+  <!-- Fonts -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
 
   
   <link rel="stylesheet" href="studio.css">
@@ -28,7 +31,7 @@
  <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
- <div class="iconContainerDesktop"><a href="index.html" class="logo">Nocturne</a> <img class="logo-pic" src="images/flash-34.svg"></div>
+ <div class="iconContainerDesktop"><a href="index.html" class="logo">zk2art</a> <img class="logo-pic" src="images/zklogo.png"></div>
 
       <nav>
         <ul class="nav-list">
@@ -53,13 +56,13 @@
   <div class="mobile-header">
     <div class="hamburgerContainer">
       <button class="hamburger-btn" aria-label="Open menu">☰</button>
-       <div class="iconContainer"><a href="index.html" class="logo">Nocturne</a> <img class="logo-pic" src="images/flash-34.svg"></div>
+       <div class="iconContainer"><a href="index.html" class="logo">zk2art</a> <img class="logo-pic" src="images/zklogo.png"></div>
 
 
     </div>
     <div class="mobile-overlay">
     <div class="container-mobile">
-      <a href="index.html" class="logo-mobile">Nocturne</a>
+      <a href="index.html" class="logo-mobile">zk2art</a>
 <button class="hamburger-btn close" aria-label="Close menu">&times;</button>
       <nav>
         <ul class="nav-list-mobile">
@@ -79,7 +82,7 @@
   <div class="page-indicator-wrapper">
   <div class="container">
     <div class="page-indicator">
-      <span class="brand">Nocturne</span>
+      <span class="brand">zk2art</span>
       <span class="dividerP">/</span>
       <span class="current-page">Home</span>
     </div>
@@ -121,20 +124,20 @@
     <div class="container about-grid">
       <div class="about-image">
         <img
-          src="images/flash-5.svg"
-          alt="Geometric studio design"
+          src="images/IMG_8066.jpg"
+          alt="ornamental chandelier"
         />
         <img
-          src="images/flash-9.svg"
-          alt="Geometric studio design"
+          src="images/IMG_8070.jpg"
+          alt="Bibical Violin"
         />
         <img
-          src="images/flash-8.svg"
-          alt="Geometric studio design"
+          src="images/IMG_8069.jpg"
+          alt="The SkullThrone"
         />
             <img
-          src="images/flash-3.svg"
-          alt="Geometric studio design"
+          src="images/IMG_8064.jpg"
+          alt="The SkullThrone Side Angle"
         />
       </div>
 
@@ -142,10 +145,10 @@
       <div class="about-content">
         <h2 class="section-title">About Me</h2>
         <p>
-         Nocturne is a fictional tattoo studio built for this interactive portfolio.
+         Zachary Kamysz creates custom tattoos at Aztek Ink in Tinley Park, Illinois. His work ranges from detailed black-and-gray portraits to bold horror pieces.
         </p>
         <p>
-       Explore the original geometric flash designs, preview merchandise, or try the booking flow with sample details.
+       <a href="https://www.instagram.com/zk2art/">See recent work on Instagram</a> or <a href="mailto:zkamysztattoo@gmail.com">email Zachary</a> to discuss a design.
         </p>
       </div>
     </div>
@@ -163,8 +166,8 @@
       <div class="portfolio-grid">
         <article class="portfolio-card">
           <img
-             src="images/flash-31.svg"
-            alt="Geometric studio design"
+             src="tattooimgs/image30.jpeg"
+            alt="Blackwork tattoo example"
           />
           <div class="portfolio-card-content">
             <h3>Blackwork</h3>
@@ -174,8 +177,8 @@
 
         <article class="portfolio-card">
           <img
-              src="images/flash-16.svg"
-            alt="Geometric studio design"
+              src="tattooimgs/image15.jpeg"
+            alt="Divine Triumphant Tattoo"
           />
           <div class="portfolio-card-content">
             <h3>Illustrative</h3>
@@ -185,8 +188,8 @@
 
         <article class="portfolio-card">
           <img
-        src="images/flash-10.svg"
-        alt="Geometric studio design"
+        src="tattooimgs/image9.jpeg"
+        alt="Scream Tattoo"
           />
         <div class="portfolio-card-content">
   <h3>Horror</h3>
@@ -194,7 +197,7 @@
 </div>
         </article>
       </div>
-     <div class="viewAll"><a href="portfolio.html" target="_blank">View More</a></div>
+     <div class="viewAll"><a href="portfolio.html" target="_blank" rel="noopener noreferrer">View More</a></div>
     </div>
   </section>
 
@@ -276,12 +279,12 @@
     <!-- Product 1 -->
     <article class="merch-card">
       <div class="merch-img-wrap">
-        <img src="images/flash-32.svg" alt="Geometric studio design">
-        <span class="merch-badge">Solstice</span>
+        <img src="images/outtatime.png" alt="Outta Time! short sleeve shirt">
+        <span class="merch-badge">Outta Time!</span>
       </div>
 
       <div class="merch-card-content">
-        <h3>Solstice Tee</h3>
+        <h3>Outta Time! Tee</h3>
         <p class="merch-description">
            Lightweight everyday tee with a clean streetwear fit.
         </p>
@@ -295,12 +298,12 @@
           <a
             href="merch.html"
             class="merch-btn merch-btn-secondary view-details-btn"
-            data-title="Solstice Tee"
+            data-title="Outta Time! Tee"
             data-description="Lightweight everyday tee with a clean streetwear fit and bold graphic presence."
             data-price="$30"
             data-size="Sizes S–XXL"
-            data-badge="Solstice"
-            data-image="images/flash-32.svg"
+            data-badge="Outta Time!"
+            data-image="images/outtatime.png"
           >
             View Details
           </a>
@@ -311,12 +314,12 @@
     <!-- Product 2 -->
     <article class="merch-card">
       <div class="merch-img-wrap">
-        <img src="images/flash-33.svg" alt="Geometric studio design">
-        <span class="merch-badge">Eclipse</span>
+        <img src="images/timesup.png" alt="Times Up! short sleeve shirt">
+        <span class="merch-badge">Times Up!</span>
       </div>
 
       <div class="merch-card-content">
-        <h3>Eclipse Tee</h3>
+        <h3>Times Up! Tee</h3>
         <p class="merch-description">
             Comfortable Tee to remind you of inevitability!
         </p>
@@ -330,12 +333,12 @@
           <a
             href="merch.html"
             class="merch-btn merch-btn-secondary view-details-btn"
-            data-title="Eclipse Tee"
+            data-title="Times Up! Tee"
             data-description="Comfortable everyday tee with a sharp graphic concept and a clean, easy fit."
             data-price="$40"
             data-size="Sizes S–XXL"
-            data-badge="Eclipse"
-            data-image="images/flash-33.svg"
+            data-badge="Times Up!"
+            data-image="images/timesup.png"
           >
             View Details
           </a>
@@ -366,7 +369,7 @@
     </div>
 
     <form class="consultation-form" id="consultationForm" autocomplete="off">
-      <p><strong>Portfolio demo</strong> — Use fictional details only. Nothing is sent.</p>
+      <p><strong>Portfolio demo</strong> — This form only previews the process. Use sample details. For appointments, <a style="color:inherit;text-decoration:underline" href="mailto:zkamysztattoo@gmail.com">email Zachary</a>.</p>
     
 
     
@@ -530,23 +533,24 @@
       <div class="contact-grid">
         <div class="contact-card">
           <h3>Email</h3>
-          <p>studio@example.com</p>
+          <p><a href="mailto:zkamysztattoo@gmail.com">zkamysztattoo@gmail.com</a></p>
         </div>
 
         <div class="contact-card">
           <h3>Studio</h3>
-          <p>Private studio<br>By appointment</p>
+          <a href="https://www.google.com/maps/dir//Aztek+Ink+tattoo+studio,+18400+Maple+Creek+Dr+%23300,+Tinley+Park,+IL+60477/@41.5911919,-87.8051328,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x880e235cfb6b6779:0xebff4b0d22f8cf8a!2m2!1d-87.7942477!2d41.5560686?entry=ttu&g_ep=EgoyMDI2MDQxOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><p>Aztek Ink</p>
+          <p>18400 Maple Creek Dr #300,<br> Tinley Park, IL 60477</p></a>
         </div>
 
         <div class="contact-card-3">
             <div class="cont">
           <h3>Instagram</h3><br>
-          <p>@demo.studio</p>
+          <p><a href="https://www.instagram.com/zk2art/" target="_blank" rel="noopener noreferrer">@zk2art</a></p>
           </div>
           <div class="divider"></div>
           <div class="cont">
           <h3>Facebook</h3><br>
-            <p>@demo.studio</p>
+            <p><a href="https://www.facebook.com/zack.kamysz/" target="_blank" rel="noopener noreferrer">@zack.kamysz</a></p>
             </div>
         </div>
 
@@ -564,7 +568,7 @@
   <div class="section-divider" aria-hidden="true"></div>
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Nocturne Studio. All rights reserved.</p>
+      <p>&copy; 2026 Zachary Kamysz. All rights reserved.</p>
     </div>
   
 
