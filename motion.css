@@ -27,8 +27,8 @@
   .ember-field i:nth-child(5n) { width: 4px; height: 4px; background: #fff6d6; }
   @keyframes drift {
     0%, 100% { opacity: 0; }
-    12%, 52%, 85% { opacity: .82; }
-    32%, 68% { opacity: .42; }
+    16%, 80% { opacity: .80; }
+    48% { opacity: .60; }
     to { transform: translate(var(--sway), -105vh); }
   }
   @media (max-width: 700px) {

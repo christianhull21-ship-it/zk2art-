@@ -11,11 +11,11 @@
     field.setAttribute("aria-hidden", "true");
     for (let i = 0; i < 30; i++) {
       const spark = document.createElement("i");
-      const seconds = 10 + Math.random() * 9;
+      const seconds = 15 + Math.random() * 5;
       spark.style.left = (i * 61.8 + 4) % 100 + "%";
       spark.style.setProperty("--flight", seconds + "s");
       spark.style.setProperty("--start", -Math.random() * seconds + "s");
-      spark.style.setProperty("--sway", Math.random() * 150 - 75 + "px");
+      spark.style.setProperty("--sway", Math.random() * 64 - 32 + "px");
       field.append(spark);
     }
     main.append(field);
