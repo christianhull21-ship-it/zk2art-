@@ -9,9 +9,9 @@
     const field = document.createElement("div");
     field.className = "ember-field";
     field.setAttribute("aria-hidden", "true");
-    for (let i = 0; i < 36; i++) {
+    for (let i = 0; i < 30; i++) {
       const spark = document.createElement("i");
-      const seconds = 8 + Math.random() * 9;
+      const seconds = 10 + Math.random() * 9;
       spark.style.left = (i * 61.8 + 4) % 100 + "%";
       spark.style.setProperty("--flight", seconds + "s");
       spark.style.setProperty("--start", -Math.random() * seconds + "s");
@@ -37,7 +37,7 @@
     let pending = 0;
     function moveArch() {
       pending = 0;
-      main.style.setProperty("--arch-shift", Math.round(window.scrollY * .24) + "px");
+      main.style.setProperty("--arch-shift", Math.round(window.scrollY * .18) + "px");
     }
     function onScroll() {
       if (!pending) pending = requestAnimationFrame(moveArch);
@@ -64,20 +64,20 @@
           if (!entry.isIntersecting) continue;
           const node = entry.target;
           observer.unobserve(node);
-          const delay = Math.min(order++, 3) * 100;
+          const delay = Math.min(order++, 3) * 80;
           const edge = node.querySelector(":scope > .edge-trace");
           if (edge) {
             // Trace on entry so touch users also see the effect without hovering.
             track(edge.animate([
               { strokeDashoffset: "1", opacity: 1 },
               { strokeDashoffset: "0", opacity: 1, offset: .65 },
-              { strokeDashoffset: "0", opacity: 1, offset: .8 },
+              { strokeDashoffset: "0", opacity: 1, offset: .74 },
               { strokeDashoffset: "0", opacity: 0 }
             ], { duration: 1700, delay: delay + 150, easing: "ease-in-out" }));
           }
           if (node.matches(".success-card")) continue;
           const animation = node.animate([
-            { opacity: 0, translate: "0 44px" },
+            { opacity: 0, translate: "0 32px" },
             { opacity: 1, translate: "0 0" }
           ], {
             duration: 850, delay,

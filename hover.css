@@ -50,15 +50,15 @@
   }
   body :is(.portfolio-card, .service-card, .booking-card, .merch-card, .booking-box,
       .contact-card, .contact-card-3, .tile, .about-image, .success-card):hover {
-    transform: translateY(-6px);
+    transform: translateY(-4px);
     border-color: var(--hover-gold);
-    box-shadow: 0 20px 38px #0008, 0 0 24px #d99d4338, inset 0 0 14px #f8c57212;
+    box-shadow: 0 20px 38px #0008, 0 0 24px #d99d432b, inset 0 0 14px #f8c57212;
   }
   .portfolio-card img, .about-image img, .merch-img-wrap img, .tile img {
     transition: transform .65s var(--hover-ease), filter .48s;
   }
   .portfolio-card:hover img, .merch-card:hover .merch-img-wrap img, .tile:hover img {
-    transform: scale(1.045);
+    transform: scale(1.035);
     filter: brightness(1.1) contrast(1.04);
   }
   .portfolio-card:hover img { transform-origin: center bottom; }
@@ -68,7 +68,7 @@
     transform-origin: left center;
   }
   :is(.merch-card, .portfolio-card):hover > :is(.merch-card-content, .portfolio-card-content)::before {
-    scale: 1.22;
+    scale: 1.16;
     filter: drop-shadow(0 0 4px #ffc66799);
   }
 
@@ -80,8 +80,8 @@
   body button:enabled:hover,
   body :is(.btn, .book-btn, .viewAll, .social-btn, .merch-btn,
       .booking-btn, .booking-modal-btn, .merch-modal-shopify-btn):hover {
-    transform: translateY(-3px) scale(1.025);
-    filter: brightness(1.12);
+    transform: translateY(-3px) scale(1.018);
+    filter: brightness(1.09);
     border-color: var(--hover-gold);
     box-shadow: 0 8px 20px #0005, 0 0 18px #e2a44450, inset 0 0 10px #ffcf761c;
   }

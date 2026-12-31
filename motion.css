@@ -20,19 +20,19 @@
     height: 3px;
     border-radius: 50%;
     background: #ffe3a2;
-    box-shadow: 0 0 5px 1px #ffbd43, 0 0 12px 3px #e7832866;
+    box-shadow: 0 0 5px 1px #ffbd43ce, 0 0 12px 3px #e783284d;
     animation: drift var(--flight) linear var(--start) infinite;
   }
   .ember-field i:nth-child(3n) { width: 2px; height: 2px; }
   .ember-field i:nth-child(5n) { width: 4px; height: 4px; background: #fff6d6; }
   @keyframes drift {
     0%, 100% { opacity: 0; }
-    12%, 52%, 85% { opacity: .95; }
+    12%, 52%, 85% { opacity: .82; }
     32%, 68% { opacity: .42; }
     to { transform: translate(var(--sway), -105vh); }
   }
   @media (max-width: 700px) {
-    .ember-field i:nth-child(n+16) { display: none; }
+    .ember-field i:nth-child(n+14) { display: none; }
   }
 
   .trace-card { position: relative; }
@@ -46,8 +46,8 @@
     z-index: 5;
     fill: none;
     stroke: #ffdb8b;
-    filter: drop-shadow(0 0 4px #ffae37);
-    stroke-width: 5;
+    filter: drop-shadow(0 0 4px #ffae37b0);
+    stroke-width: 4;
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
     transition: stroke-dashoffset .35s ease-in;
@@ -70,15 +70,15 @@
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: linear-gradient(110deg, transparent 27%, #ffe3a750 43%, #fffce4c4 50%, #ffe3a750 57%, transparent 73%);
-    animation: glint 3.8s ease-in-out infinite;
+    background: linear-gradient(110deg, transparent 27%, #ffe3a73b 43%, #fffce494 50%, #ffe3a73b 57%, transparent 73%);
+    animation: glint 4.8s ease-in-out infinite;
   }
   .booking-card:nth-child(2) .booking-btn::before { animation-delay: .35s; }
   .booking-card:nth-child(3) .booking-btn::before { animation-delay: .7s; }
   .btn-secondary::before, .booking-btn-secondary::before { animation-delay: 1s; }
   @keyframes glint {
     0% { transform: translateX(-110%); }
-    34%, 100% { transform: translateX(110%); }
+    31%, 100% { transform: translateX(110%); }
   }
 }
 
